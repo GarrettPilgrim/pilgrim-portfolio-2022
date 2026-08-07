@@ -9,19 +9,19 @@ const Footer = () => {
   return (
     <>
       <footer>
-        <form name="contact" method="POST" action="/success" onSubmit="submit">
+        <form name="contact" method="POST" action="/success">
           <input type="hidden" name="form-name" value="contact" />
           <h2>Get in Touch</h2>
           <fieldset>
-            <label for="name">
+            <label htmlFor="name">
               Name:
               <input id="name" name="name" type="text" />
             </label>
-            <label for="email">
+            <label htmlFor="email">
               Email:
               <input id="email" name="email" type="email" />
             </label>
-            <label for="info">
+            <label htmlFor="info">
               How can I help you?
               <textarea id="info" name="info"></textarea>
             </label>

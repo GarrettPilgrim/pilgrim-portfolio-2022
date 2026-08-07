@@ -38,7 +38,7 @@ const WillyWonka = () => {
           <li>Component-based design</li>
           <li>CSS</li>
           <li>HTML</li>
-          <li>Javascript</li>
+          <li>JavaScript</li>
           <li>Next.js</li>
           <li>React</li>
           <li>UI/UX</li>

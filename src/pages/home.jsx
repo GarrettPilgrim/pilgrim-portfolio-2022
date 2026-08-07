@@ -19,7 +19,7 @@ const Home = () => {
           alt=""
           header="Development"
           subheader="My professional and passion web projects"
-          link="/dev"
+          link="/web"
         />
         <GridItem
           cover={DesignCover}
@@ -40,7 +40,7 @@ const Home = () => {
           cover={ResumeCover}
           alt=""
           header="Resume"
-          subheader="My jobs, educations, skills, and awards"
+          subheader="My jobs, education, skills, and awards"
           link="/resume"
         />
         {/* Bullet list/ghost resume template for cover */}
@@ -99,7 +99,7 @@ const Home = () => {
         <p>
           While working on my master's degree, one class introduced me to the
           broader world of web development. In this class, I learned the
-          foundations of HTML, CSS, Javascript, and responsive web design.
+          foundations of HTML, CSS, JavaScript, and responsive web design.
           That's when something clicked in my brain. I love to code.
         </p>
         <p>

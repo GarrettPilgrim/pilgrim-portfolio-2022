@@ -21,7 +21,7 @@ class Teachable extends React.Component {
           </p>
           <h2>The Strategy</h2>
           <p>
-            For each step of the course, I lead the video production efforts.
+            For each step of the course, I led the video production efforts.
             You can learn more about the videography work under the motion page.
           </p>
           <p>

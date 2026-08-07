@@ -30,7 +30,7 @@ class PilgrimWedding extends React.Component {
             the opportunity to build a wedding landing page to learn.
           </p>
           <p>
-            Key points concepts I wanted to work with were CSS-in-JS, styled
+            Key concepts I wanted to work with were CSS-in-JS, styled
             components, component-based development, launching with Netlify, and
             handling form submissions.
           </p>

@@ -20,7 +20,7 @@ const ThisPortfolio = () => {
         </p>
         <p>
           My last portfolio was difficult to update and maintain. A key part of
-          this portfolio was to make maintainence easier.
+          this portfolio was to make maintenance easier.
         </p>
         <h2>The Solution</h2>
         <p>
@@ -33,8 +33,8 @@ const ThisPortfolio = () => {
           and breakpoints.
         </p>
         <p>
-          The components allow for easy updates to individual, reuasable parts
-          of the site without much hassle.
+          The components allow for easy updates to individual, reusable parts of
+          the site without much hassle.
         </p>
         <p>
           All code runs through tests before pushing to the primary Git branch.

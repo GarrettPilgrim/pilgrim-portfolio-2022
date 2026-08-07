@@ -27,7 +27,7 @@ const Chulo = () => {
           final step in Illustrator was adding the typography.
         </p>
         <p>
-          From there are brought the vector into Fresco to add brush details and
+          From there I brought the vector into Fresco to add brush details and
           the splash color effect. Then I exported it to Photoshop to adjust the
           sizing and background color.
         </p>

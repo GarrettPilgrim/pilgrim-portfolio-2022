@@ -37,24 +37,20 @@ function Index() {
   const location = useLocation();
   const currentOutlet = useOutlet();
 
-  const { nodeRef } =
-    routes.find((route) => route.path === location.pathname) ?? {};
+  // MATCH THE ROUTE, FALLING BACK TO THE CATCH-ALL FOR UNKNOWN PATHS
+  const currentRoute =
+    routes.find((route) => route.path === location.pathname) ??
+    routes.find((route) => route.path === "*");
 
-  // REWORK LOCATION NAME FOR PAGE TITLES
-  const styleTitle = () => {
-    const pageTitle = location.pathname.replaceAll("/", " ");
-    const newPageTitle = pageTitle.charAt(1).toUpperCase() + pageTitle.slice(2);
-    return newPageTitle;
-  };
+  const { nodeRef } = currentRoute ?? {};
 
   // SET HOME TITLE AND SUB PAGE TITLES
   useEffect(() => {
-    if (styleTitle()) {
-      document.title = `Garrett Pilgrim — ` + styleTitle();
-    } else {
-      document.title = `Garrett Pilgrim Portfolio`;
-    }
-  });
+    document.title =
+      currentRoute && currentRoute.path !== "/"
+        ? `Garrett Pilgrim — ${currentRoute.name}`
+        : `Garrett Pilgrim Portfolio`;
+  }, [currentRoute]);
 
   return (
     <>

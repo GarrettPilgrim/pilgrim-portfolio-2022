@@ -33,7 +33,7 @@ class Donut extends React.Component {
           </p>
           <h2>The Process</h2>
           <p>
-            I followed the each step of the tutorial video and kept the donut
+            I followed each step of the tutorial video and kept the donut
             theme. However, I put my own spin on the styling, effects, and
             animation process.
           </p>

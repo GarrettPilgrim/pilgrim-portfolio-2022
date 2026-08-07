@@ -163,7 +163,7 @@ const jobs = {
           contract basis in the Department of Journalism and Strategic Media.
         </p>
         <p>
-          The web development courses emphasized HTML, CSS, and Javascript
+          The web development courses emphasized HTML, CSS, and JavaScript
           languages with principles focused on responsiveness, accessibility,
           DRY and clean code, and user experience.
         </p>
@@ -172,7 +172,7 @@ const jobs = {
           <li>Multimedia Storytelling</li>
           <li>Visual Media</li>
           <li>Web Publishing 1: HTML & CSS</li>
-          <li>Web Publishing 2: HTML, CSS & Javascript</li>
+          <li>Web Publishing 2: HTML, CSS & JavaScript</li>
         </ul>
       </div>
     ),
@@ -252,7 +252,7 @@ const jobs = {
           edited the site’s copy for SEO.
         </p>
         <p>
-          With Pi Beta Phi, I lead the creation of a{" "}
+          With Pi Beta Phi, I led the creation of a{" "}
           <a href="https://www.meeman901strategies.com/copy-of-fedex-institute-of-technolo">
             new recruitment video
           </a>{" "}
@@ -377,13 +377,13 @@ const edu = {
         <p>
           The degree emphasized visual study with research into user interaction
           and experience with media. While working towards graduation, I won Top
-          Student Paper at the AEJMC Southeast Colloqium for research on user
+          Student Paper at the AEJMC Southeast Colloquium for research on user
           interaction with humor and design.
         </p>
       </div>
     ),
     courses: [
-      "Analytics and Evalutation",
+      "Analytics and Evaluation",
       "Information Design",
       "Interactive Graphic Design",
       "Pixar in a Box",
@@ -428,7 +428,7 @@ const skills = [
   "Video Production",
 ];
 
-const technlogies = [
+const technologies = [
   "After Effects",
   "Blender",
   "CSS3",
@@ -436,7 +436,7 @@ const technlogies = [
   "Git/Github",
   "HTML5",
   "Illustrator",
-  "Javascript ES6",
+  "JavaScript ES6",
   "Netlify",
   "Next.js",
   "Node.js",
@@ -504,17 +504,19 @@ const certifications = {
     date: "January 2023",
     from: "freeCodeCamp",
     description: (
-      <p>
-        I took the JavaScript Algorithms and Data Structures certificate to
-        valid skills with the programming language and boost my skills
-        including:
+      <>
+        <p>
+          I took the JavaScript Algorithms and Data Structures certificate to
+          validate and boost my skills with the programming language,
+          including:
+        </p>
         <ul>
           <li>Data structures</li>
           <li>ES6 JavaScript</li>
           <li>Functional Programming</li>
           <li>Object Oriented Programming</li>
         </ul>
-      </p>
+      </>
     ),
   },
   responsive: {
@@ -522,16 +524,18 @@ const certifications = {
     date: "January 2023",
     from: "freeCodeCamp",
     description: (
-      <p>
-        The Responsive Web Design certificate refreshed and strengthened my
-        knowledge of core HTML and CSS with a focus on:
+      <>
+        <p>
+          The Responsive Web Design certificate refreshed and strengthened my
+          knowledge of core HTML and CSS with a focus on:
+        </p>
         <ul>
           <li>Accessibility</li>
           <li>CSS3</li>
           <li>HTML5</li>
           <li>Responsive Web Design</li>
         </ul>
-      </p>
+      </>
     ),
   },
   seo: {
@@ -539,9 +543,11 @@ const certifications = {
     date: "January 2023",
     from: "Hubspot",
     description: (
-      <p>
-        I refreshed and furthed my knowledge of the best search engine
-        optimization practices with Hubspot with a focus on:
+      <>
+        <p>
+          I refreshed and furthered my knowledge of the best search engine
+          optimization practices with Hubspot with a focus on:
+        </p>
         <ul>
           <li>Keyword Research</li>
           <li>Link Building</li>
@@ -549,7 +555,7 @@ const certifications = {
           <li>SEO Basics</li>
           <li>Technical SEO</li>
         </ul>
-      </p>
+      </>
     ),
   },
 };
@@ -677,7 +683,7 @@ export {
   awards,
   design,
   motion,
-  technlogies,
+  technologies,
   getGridItems,
   certifications,
 };

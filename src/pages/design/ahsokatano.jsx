@@ -43,14 +43,14 @@ const Ahsoka = () => {
         </figure>
         <p>
           A key element was still needed: Her lightsaber. I decided it best to
-          built the lightsaber hilt and base blade in Illustrator so I could get
+          build the lightsaber hilt and base blade in Illustrator so I could get
           the details more precise (it is metal after all). Then I brought the
           blade into Fresco and layered a hue around the edges to create a
           glowing effect.
         </p>
         <p>
           After adding the lightsaber, I adjusted the shadows a bit more to
-          match the blades light. I also sketched out her hand over the hilt as
+          match the blade's light. I also sketched out her hand over the hilt as
           well as added her arm extending out of the robes/poncho.
         </p>
         {/* <h2>The Creation</h2> */}

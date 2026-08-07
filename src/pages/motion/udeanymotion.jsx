@@ -16,17 +16,17 @@ class UdeanyMotion extends React.Component {
           <iframe
             src="https://www.youtube-nocookie.com/embed/h7k1A5uDIXg"
             title="YouTube video player"
-            frameborder="0"
+            frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
+            allowFullScreen
           ></iframe>
           <h3>Course Promo Video</h3>
           <iframe
             src="https://www.youtube.com/embed/UiFyDTTOWqs"
             title="YouTube video player"
-            frameborder="0"
+            frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
+            allowFullScreen
           ></iframe>
           <h2>The Need</h2>
           <p>

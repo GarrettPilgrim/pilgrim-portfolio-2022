@@ -7,7 +7,7 @@ import {
   edu,
   skills,
   awards,
-  technlogies,
+  technologies,
   certifications,
 } from "../info/info";
 
@@ -58,7 +58,7 @@ const Resume = () => {
   };
 
   const getArr = (Arr) => {
-    return Arr.map((i) => <li>{i}</li>);
+    return Arr.map((i) => <li key={i}>{i}</li>);
   };
 
   return (
@@ -89,9 +89,9 @@ const Resume = () => {
         </FancyList>
       </section>
       <section>
-        <h2>Technlogies</h2>
+        <h2>Technologies</h2>
         <FancyList>
-          <ul>{getArr(technlogies)}</ul>
+          <ul>{getArr(technologies)}</ul>
         </FancyList>
       </section>
       <section>

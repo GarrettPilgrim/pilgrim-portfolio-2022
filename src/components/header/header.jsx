@@ -32,7 +32,7 @@ class Header extends React.Component {
             </li> */}
           </ul>
         </nav>
-        <Burger onClick={this.toggleMenu} />
+        <Burger />
       </header>
     );
   }
